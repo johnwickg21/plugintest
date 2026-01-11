@@ -1,0 +1,54 @@
+{
+    "9999X": {
+        "active": "0",
+        "to": "DEFAULT",
+        "transfer_items": "1",
+        "allow_warehouse_transfer": "0",
+        "allow_artifact_transfer": "1",
+        "allow_abilitycard_transfer": "1",
+        "transfer_muun": "0",
+        "transfer_gens": "0",
+        "delete_char": "1",
+        "price": "10000",
+        "price_type": "1"
+    },
+    "DEFAULT": {
+        "active": "0",
+        "to": "DEFAULT",
+        "transfer_items": "1",
+        "allow_warehouse_transfer": "0",
+        "allow_artifact_transfer": "1",
+        "allow_abilitycard_transfer": "1",
+        "transfer_muun": "0",
+        "transfer_gens": "0",
+        "delete_char": "1",
+        "price": "10000",
+        "price_type": "1"
+    },
+    "DEFAULT2": {
+        "active": "0",
+        "to": "DEFAULT",
+        "transfer_items": "1",
+        "allow_warehouse_transfer": "0",
+        "allow_artifact_transfer": "1",
+        "allow_abilitycard_transfer": "1",
+        "transfer_muun": "0",
+        "transfer_gens": "0",
+        "delete_char": "1",
+        "price": "10000",
+        "price_type": "1"
+    },
+    "5000XNORES": {
+        "active": "0",
+        "to": "DEFAULT",
+        "transfer_items": "1",
+        "allow_warehouse_transfer": "0",
+        "allow_artifact_transfer": "1",
+        "allow_abilitycard_transfer": "1",
+        "transfer_muun": "0",
+        "transfer_gens": "0",
+        "delete_char": "1",
+        "price": "10000",
+        "price_type": "1"
+    }
+}
